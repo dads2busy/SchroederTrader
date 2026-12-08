@@ -272,3 +272,4 @@ id,signal_id,pipeline,alpaca_order_id,timestamp,ticker,action,quantity,fill_pric
 271,0,basket,sim-XLK-4,2026-12-05T02:55:56.595918+00:00,XLK,BUY,4,,,FILLED,160.8,
 272,0,basket,sim-XLV-84,2026-12-05T02:55:56.595918+00:00,XLV,BUY,84,,,FILLED,185.37,
 273,0,basket,sim-XLE--3,2026-12-05T02:55:56.595918+00:00,XLE,SELL,3,,,FILLED,62.9,
+274,0,basket,sim-XLK--194,2026-12-08T07:08:31.881516+00:00,XLK,SELL,194,,,FILLED,157.24,
